@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center">
+
+    <FrameLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <RelativeLayout
+            android:id="@+id/channel"
+            android:layout_width="wrap_content"
+            android:layout_height="46dp"
+            android:layout_gravity="end|top"
+            android:layout_marginTop="76dp"
+            android:layout_marginEnd="24dp"
+            android:background="@drawable/bg_glass_pill"
+            android:gravity="center"
+            android:minWidth="84dp"
+            android:paddingHorizontal="16dp">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/content"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-medium"
+                android:shadowColor="#99000000"
+                android:shadowDy="1"
+                android:shadowRadius="4"
+                android:textColor="@color/focus"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                tools:text="001" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@android:color/transparent"
+                android:textSize="20sp"
+                android:visibility="gone"
+                tools:text="12:34:56" />
+        </RelativeLayout>
+    </FrameLayout>
+</LinearLayout>

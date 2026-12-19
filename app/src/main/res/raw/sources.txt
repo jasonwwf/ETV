@@ -1,0 +1,6 @@
+# ETV 备用在线订阅源清单（可在设置 -> 节目源中手动切换）
+https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u
+https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/ipv4/result.m3u
+https://live.zbds.top/tv/iptv4.m3u
+https://yonsm.github.io/IPTV/online/gwjx.m3u8
+https://raw.githubusercontent.com/jiandantv/IPTV2026/main/live_lite.m3u

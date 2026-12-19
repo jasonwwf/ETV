@@ -1,0 +1,28 @@
+<resources>
+    <!-- 品牌主色：极光青蓝 -->
+    <color name="focus">#22D3EE</color>
+    <color name="focus_deep">#0284C7</color>
+    <color name="focus_blue">#2563EB</color>
+
+    <!-- 影院深曜石半透明表面 -->
+    <color name="blur">#E80B101C</color>
+    <color name="surface_panel">#EB0B101C</color>
+    <color name="surface_panel_soft">#CC0F172A</color>
+    <color name="surface_section">#12FFFFFF</color>
+    <color name="surface_stroke">#26FFFFFF</color>
+    <color name="surface_divider">#1AFFFFFF</color>
+
+    <!-- 基础色与文字层级 -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="red">#FB7185</color>
+    <color name="title_blur">#F1F5F9</color>
+    <color name="description_blur">#94A3B8</color>
+    <color name="hint_muted">#64748B</color>
+
+    <!-- 现代 Switch 配色 -->
+    <color name="track_checked">#6622D3EE</color>
+    <color name="track_unchecked">#33CBD5E1</color>
+    <color name="thumb_checked">#22D3EE</color>
+    <color name="thumb_unchecked">#CBD5E1</color>
+</resources>

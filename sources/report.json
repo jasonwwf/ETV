@@ -1,0 +1,67 @@
+{
+  "generated_at": "2026-12-19 20:53:23",
+  "total_domestic_urls_tested": 3158,
+  "rejected_vod_or_fake_host": 143,
+  "rejected_frozen_hls": 74,
+  "rejected_cross_channel_collision": 0,
+  "default_playlist_channels": 213,
+  "default_playlist_urls": 570,
+  "backup_domestic_channels": 301,
+  "backup_international_channels": 1748,
+  "online_sources": [
+    {
+      "name": "Guovin 聚合源 (M3U)",
+      "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u",
+      "ok": true,
+      "status": 200,
+      "latency_ms": 376,
+      "bytes": 396412
+    },
+    {
+      "name": "Guovin IPv4 聚合源 (M3U)",
+      "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/ipv4/result.m3u",
+      "ok": true,
+      "status": 200,
+      "latency_ms": 308,
+      "bytes": 106329
+    },
+    {
+      "name": "Guovin 聚合源 (TXT)",
+      "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.txt",
+      "ok": false,
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1077)>"
+    },
+    {
+      "name": "zbds IPv4 测速源",
+      "url": "https://live.zbds.top/tv/iptv4.m3u",
+      "ok": true,
+      "status": 200,
+      "latency_ms": 753,
+      "bytes": 71836
+    },
+    {
+      "name": "Yonsm 公网精选",
+      "url": "https://yonsm.github.io/IPTV/online/gwjx.m3u8",
+      "ok": true,
+      "status": 200,
+      "latency_ms": 652,
+      "bytes": 29573
+    },
+    {
+      "name": "jiandantv 精简源",
+      "url": "https://raw.githubusercontent.com/jiandantv/IPTV2026/main/live_lite.m3u",
+      "ok": true,
+      "status": 200,
+      "latency_ms": 382,
+      "bytes": 380897
+    }
+  ],
+  "group_counts": {
+    "📺 央视频道": 24,
+    "📡 卫视频道": 43,
+    "🌏 港澳台": 20,
+    "🏀 体育频道": 6,
+    "🎬 影视剧场": 17,
+    "🏙️ 地方频道": 103
+  }
+}
